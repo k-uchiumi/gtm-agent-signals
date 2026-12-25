@@ -895,7 +895,7 @@
                     {
                         "type": "TEMPLATE",
                         "key": "javascript",
-                        "value": "function(){ try{ return screen.width && screen.height ? screen.width+'x'+screen.height : null; }catch(e){ return null; } }"
+                        "value": "function(){ try{ return screen.width != null && screen.height != null ? screen.width+'x'+screen.height : null; }catch(e){ return null; } }"
                     }
                 ],
                 "formatValue": {}
