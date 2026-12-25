@@ -69,7 +69,7 @@ Ask Advisorはベータ版なので、アカウントや言語設定によって
 
 ### 環境値（すべてのイベントに付く）
 
-`env_webdriver` `env_webgl_renderer` `env_webgl_vendor` `env_hardware_concurrency` `env_device_memory` `env_max_touch_points` `env_screen_wh` `env_pixel_ratio` `env_timezone` `env_languages_count` `env_platform` `env_cookie_enabled` `ua_raw` `ua_platform` `ua_vendor` `ua_language` `touch_support`
+`env_webdriver` `env_webgl_renderer` `env_webgl_vendor` `env_hardware_concurrency` `env_device_memory` `env_max_touch_points` `env_screen_wh` `env_pixel_ratio` `env_timezone` `env_languages_count` `env_platform` `env_cookie_enabled` `ua_raw` `ua_vendor` `ua_language` `touch_support`
 
 ### マウスの動き（`mouse_signals` イベント）
 
@@ -79,7 +79,7 @@ Ask Advisorはベータ版なので、アカウントや言語設定によって
 
 ### 上限
 
-- `mouse_signals` は環境値17個とマウス8個で、GA4の上限の25個ちょうどです。ほかのパラメータを足すと、一部が記録されません。減らすなら、同じ値が入る `ua_platform` と `env_platform` のどちらかを外してください
+- `mouse_signals` は環境値16個とマウス8個で、24個です。GA4の上限は25個なので、ほかのパラメータを2個以上足すと、一部が記録されません
 - 値は100文字までです。`ua_raw` と `env_webgl_renderer` は途中で切れることがあります
 
 ## ライセンス
