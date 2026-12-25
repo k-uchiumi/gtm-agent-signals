@@ -865,7 +865,7 @@
                     {
                         "type": "TEMPLATE",
                         "key": "javascript",
-                        "value": "function(){ try{ return navigator.languages && navigator.languages.length ? navigator.languages.length : null; }catch(e){ return null; } }"
+                        "value": "function(){ try{ return navigator.languages ? navigator.languages.length : null; }catch(e){ return null; } }"
                     }
                 ],
                 "formatValue": {}
