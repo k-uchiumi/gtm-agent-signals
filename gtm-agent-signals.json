@@ -22,13 +22,13 @@
                 "accountId": "1234567890",
                 "containerId": "12345678",
                 "tagId": "35",
-                "name": "Googleタグ（環境値）",
+                "name": "Google tag (env values)",
                 "type": "googtag",
                 "parameter": [
                     {
                         "type": "TEMPLATE",
                         "key": "tagId",
-                        "value": "{{GA4測定ID}}"
+                        "value": "{{GA4 Measurement ID}}"
                     },
                     {
                         "type": "LIST",
@@ -463,7 +463,7 @@
                     {
                         "type": "TEMPLATE",
                         "key": "measurementIdOverride",
-                        "value": "{{GA4測定ID}}"
+                        "value": "{{GA4 Measurement ID}}"
                     }
                 ],
                 "firingTriggerId": [
@@ -509,7 +509,7 @@
                 "accountId": "1234567890",
                 "containerId": "12345678",
                 "variableId": "1",
-                "name": "GA4測定ID",
+                "name": "GA4 Measurement ID",
                 "type": "c",
                 "parameter": [
                     {
