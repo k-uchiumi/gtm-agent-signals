@@ -1,0 +1,996 @@
+{
+  "exportFormatVersion": 2,
+  "exportTime": "2026-12-25 00:00:00",
+  "containerVersion": {
+    "path": "accounts/1234567890/containers/12345678/versions/0",
+    "accountId": "1234567890",
+    "containerId": "12345678",
+    "containerVersionId": "0",
+    "container": {
+      "path": "accounts/1234567890/containers/12345678",
+      "accountId": "1234567890",
+      "containerId": "12345678",
+      "name": "gtm-agent-signals",
+      "publicId": "GTM-XXXXXXX",
+      "usageContext": [
+        "WEB"
+      ],
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/1234567890/containers/12345678/workspaces?apiLink=container"
+    },
+    "tag": [
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "tagId": "35",
+        "name": "Googleタグ（環境値）",
+        "type": "googtag",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "tagId",
+            "value": "{{GA4測定ID}}"
+          },
+          {
+            "type": "LIST",
+            "key": "eventSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "ua_raw"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{JS - ua_raw}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "ua_platform"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{platform}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "ua_vendor"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{vendor}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "ua_language"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{language}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "touch_support"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{touch}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "env_cookie_enabled"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{JS Env Cookie Enabled}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "env_device_memory"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{JS Env Device Memory}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "env_hardware_concurrency"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{JS Env Hardware Concurrency}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "env_languages_count"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{JS Env Languages Count}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "env_max_touch_points"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{JS Env Max Touch Points}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "env_pixel_ratio"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{JS Env Pixel Ratio}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "env_screen_wh"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{JS Env Screen WH}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "env_platform"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{JS Env Platform}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "env_timezone"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{JS Env Timezone}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "env_webdriver"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{JS Env WebDriver}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "env_webgl_renderer"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{JS Env WebGL Renderer}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "env_webgl_vendor"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{JS Env WebGL Vendor}}"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "firingTriggerId": [
+          "2147479573"
+        ],
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "monitoringMetadata": {
+          "type": "MAP"
+        },
+        "consentSettings": {
+          "consentStatus": "NOT_NEEDED"
+        }
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "tagId": "54",
+        "name": "bot_signals",
+        "type": "html",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "html",
+            "value": "<script>\n(function() {\n  // ============================================================\n  // GTM収集タグ：マウス集計値のみ\n  // env_fingerprint系はカスタムJavaScript変数に切り出し済み\n  // ============================================================\n  var CONFIG = {\n    RING_BUFFER_SIZE: 50,\n    THROTTLE_MS: 30,\n    MIN_MOVE_DISTANCE: 2,\n    EVENT_MOUSE: 'mouse_signals'\n  };\n\n  // ユーティリティ\n  function mean(arr) {\n    if (!arr.length) return null;\n    return arr.reduce(function(s,v){ return s+v; }, 0) / arr.length;\n  }\n  function stddev(arr, avg) {\n    if (arr.length < 2) return null;\n    var m = (avg !== undefined) ? avg : mean(arr);\n    var variance = arr.reduce(function(s,v){ return s+(v-m)*(v-m); }, 0) / arr.length;\n    return Math.sqrt(variance);\n  }\n\n  // 送信関数\n  function sendSignals(eventName, params) {\n    window.dataLayer = window.dataLayer || [];\n    var payload = { event: eventName };\n    for (var k in params) { if (params.hasOwnProperty(k)) payload[k] = params[k]; }\n    window.dataLayer.push(payload);\n  }\n\n  // ポインタデバイス判定（タッチのみ端末は除外）\n  function hasPointer() {\n    try { return window.matchMedia('(pointer: fine)').matches; } catch(e) { return false; }\n  }\n\n  // リングバッファ・状態\n  var _ring = [];\n  var _lastMoveT = 0;\n  var _hadMoveBeforeClick = null;\n\n  function pushRing(point) {\n    _ring.push(point);\n    if (_ring.length > CONFIG.RING_BUFFER_SIZE) _ring.shift();\n  }\n\n  function onMouseMove(e) {\n    var now = Date.now();\n    if (now - _lastMoveT < CONFIG.THROTTLE_MS) return;\n    _lastMoveT = now;\n    if (_ring.length > 0) {\n      var prev = _ring[_ring.length - 1];\n      var dx = e.clientX - prev.x;\n      var dy = e.clientY - prev.y;\n      if (Math.sqrt(dx*dx + dy*dy) < CONFIG.MIN_MOVE_DISTANCE) return;\n    }\n    pushRing({ t: now, x: e.clientX, y: e.clientY });\n  }\n\n  function onMouseClick() {\n    _hadMoveBeforeClick = _ring.length > 0;\n  }\n\n  function computeMouseSignals() {\n    var n = _ring.length;\n    var params = {\n      mm_had_move_before_click: _hadMoveBeforeClick,\n      mm_mean_speed:            null,\n      mm_max_speed:             null,\n      mm_speed_cv:              null,\n      mm_straightness:          null,\n      mm_direction_changes:     null,\n      mm_accel_sign_flips:      null,\n      mm_sample_count:          n\n    };\n    if (n < 2) return params;\n\n    var speeds = [];\n    var accels = [];\n    var dirChanges = 0;\n    var accelSignFlips = 0;\n    var totalPathLen = 0;\n\n    for (var i = 1; i < n; i++) {\n      var dt = _ring[i].t - _ring[i-1].t;\n      if (dt <= 0) continue;\n      var dx = _ring[i].x - _ring[i-1].x;\n      var dy = _ring[i].y - _ring[i-1].y;\n      var dist = Math.sqrt(dx*dx + dy*dy);\n      speeds.push(dist / dt);\n      totalPathLen += dist;\n\n      if (i >= 2) {\n        var dx1 = _ring[i-1].x - _ring[i-2].x;\n        var dy1 = _ring[i-1].y - _ring[i-2].y;\n        var cross = dx1 * dy - dy1 * dx;\n        if (i > 2) {\n          var dx0 = _ring[i-2].x - _ring[i-3].x;\n          var dy0 = _ring[i-2].y - _ring[i-3].y;\n          var crossPrev = dx0*(_ring[i-1].y-_ring[i-2].y) - dy0*(_ring[i-1].x-_ring[i-2].x);\n          if (crossPrev !== 0 && cross !== 0 && (cross > 0) !== (crossPrev > 0)) dirChanges++;\n        }\n        if (speeds.length >= 2) {\n          var a = speeds[speeds.length-1] - speeds[speeds.length-2];\n          if (accels.length > 0) {\n            var aPrev = accels[accels.length-1];\n            if (aPrev !== 0 && a !== 0 && (a > 0) !== (aPrev > 0)) accelSignFlips++;\n          }\n          accels.push(a);\n        }\n      }\n    }\n\n    var startEnd = (function(){\n      var dx = _ring[n-1].x - _ring[0].x;\n      var dy = _ring[n-1].y - _ring[0].y;\n      return Math.sqrt(dx*dx + dy*dy);\n    })();\n\n    var avgSpd = mean(speeds);\n    var sdSpd  = stddev(speeds, avgSpd);\n\n    params.mm_mean_speed        = avgSpd !== null ? Math.round(avgSpd*1000)/1000 : null;\n    params.mm_max_speed         = speeds.length ? Math.round(Math.max.apply(null,speeds)*1000)/1000 : null;\n    params.mm_speed_cv          = (avgSpd && avgSpd > 0 && sdSpd !== null) ? Math.round((sdSpd/avgSpd)*1000)/1000 : null;\n    params.mm_straightness      = (startEnd > 1 && totalPathLen > 0) ? Math.round((totalPathLen/startEnd)*1000)/1000 : null;\n    params.mm_direction_changes = dirChanges;\n    params.mm_accel_sign_flips  = accelSignFlips;\n\n    return params;\n  }\n\n  // 送信済みフラグ\n  var _sent = false;\n  function sendMouse() {\n    if (_sent) return;\n    _sent = true;\n    sendSignals(CONFIG.EVENT_MOUSE, computeMouseSignals());\n  }\n\n  // 初期化\n  function init() {\n    if (!hasPointer()) {\n      // モバイル等：ポインタなしを明示して送信\n      sendSignals(CONFIG.EVENT_MOUSE, {\n        mm_had_move_before_click: null,\n        mm_mean_speed: null, mm_max_speed: null, mm_speed_cv: null,\n        mm_straightness: null, mm_direction_changes: null,\n        mm_accel_sign_flips: null, mm_sample_count: 0\n      });\n      return;\n    }\n    document.addEventListener('mousemove', onMouseMove, { passive: true });\n    document.addEventListener('click',     onMouseClick, { passive: true });\n    document.addEventListener('visibilitychange', function() {\n      if (document.visibilityState === 'hidden') sendMouse();\n    });\n    window.addEventListener('pagehide',     sendMouse);\n    window.addEventListener('beforeunload', sendMouse);\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', init);\n  } else {\n    init();\n  }\n})();\n</script>\n"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "supportDocumentWrite",
+            "value": "false"
+          }
+        ],
+        "firingTriggerId": [
+          "2147479573"
+        ],
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "monitoringMetadata": {
+          "type": "MAP"
+        },
+        "consentSettings": {
+          "consentStatus": "NOT_NEEDED"
+        }
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "tagId": "56",
+        "name": "mouse_signals",
+        "type": "gaawe",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "sendEcommerceData",
+            "value": "false"
+          },
+          {
+            "type": "LIST",
+            "key": "eventSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "mm_accel_sign_flips"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{Mouse Accel Sign Flips}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "mm_direction_changes"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{Mouse Direction Changes}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "mm_had_move_before_click"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{Mouse Had Move Before Click}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "mm_max_speed"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{Mouse Max Speed (px/ms)}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "mm_mean_speed"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{Mouse Mean Speed (px/ms)}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "mm_sample_count"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{Mouse Sample Count}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "mm_speed_cv"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{Mouse Speed CV}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "mm_straightness"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{Mouse Straightness Ratio}}"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventName",
+            "value": "mouse_signals"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "measurementIdOverride",
+            "value": "{{GA4測定ID}}"
+          }
+        ],
+        "firingTriggerId": [
+          "55"
+        ],
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "monitoringMetadata": {
+          "type": "MAP"
+        },
+        "consentSettings": {
+          "consentStatus": "NOT_NEEDED"
+        }
+      }
+    ],
+    "trigger": [
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "triggerId": "55",
+        "name": "mouse_signals",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "mouse_signals"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "variable": [
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "1",
+        "name": "GA4測定ID",
+        "type": "c",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "value",
+            "value": "G-XXXXXXXXXX"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "43",
+        "name": "JS - ua_raw",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function () {\n  return navigator.userAgent;\n}"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "44",
+        "name": "platform",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function() { return navigator.platform; }"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "45",
+        "name": "vendor",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function() { return navigator.vendor; }"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "46",
+        "name": "language",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function() { return navigator.language; }"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "47",
+        "name": "touch",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function() { return ('ontouchstart' in window); }"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "57",
+        "name": "Mouse Had Move Before Click",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "mm_had_move_before_click"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "58",
+        "name": "Mouse Mean Speed (px/ms)",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "mm_mean_speed"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "59",
+        "name": "Mouse Max Speed (px/ms)",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "mm_max_speed"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "60",
+        "name": "Mouse Speed CV",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "mm_speed_cv"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "61",
+        "name": "Mouse Straightness Ratio",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "mm_straightness"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "62",
+        "name": "Mouse Direction Changes",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "mm_direction_changes"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "63",
+        "name": "Mouse Accel Sign Flips",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "mm_accel_sign_flips"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "64",
+        "name": "Mouse Sample Count",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "mm_sample_count"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "82",
+        "name": "JS Env WebDriver",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function(){ return navigator.webdriver === true ? true : (navigator.webdriver === false ? false : null); }"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "83",
+        "name": "JS Env Hardware Concurrency",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function(){ try{ return navigator.hardwareConcurrency || null; }catch(e){ return null; } }"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "84",
+        "name": "JS Env Device Memory",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function(){ try{ return navigator.deviceMemory || null; }catch(e){ return null; } }"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "85",
+        "name": "JS Env Max Touch Points",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function(){ try{ return navigator.maxTouchPoints !== undefined ? navigator.maxTouchPoints : null; }catch(e){ return null; } }"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "86",
+        "name": "JS Env Platform",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function(){ try{ return navigator.platform || null; }catch(e){ return null; } }"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "87",
+        "name": "JS Env Languages Count",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function(){ try{ return navigator.languages && navigator.languages.length ? navigator.languages.length : null; }catch(e){ return null; } }"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "88",
+        "name": "JS Env Pixel Ratio",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function(){ try{ return window.devicePixelRatio || null; }catch(e){ return null; } }"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "89",
+        "name": "JS Env Screen WH",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function(){ try{ return screen.width && screen.height ? screen.width+'x'+screen.height : null; }catch(e){ return null; } }"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "90",
+        "name": "JS Env Timezone",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function(){ try{ return Intl.DateTimeFormat().resolvedOptions().timeZone || null; }catch(e){ return null; } }"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "91",
+        "name": "JS Env Cookie Enabled",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function(){ try{ return navigator.cookieEnabled !== undefined ? navigator.cookieEnabled : null; }catch(e){ return null; } }"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "92",
+        "name": "JS Env WebGL Vendor",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function(){ try{ var c=document.createElement('canvas'); var g=c.getContext('webgl')||c.getContext('experimental-webgl'); if(!g) return null; var d=g.getExtension('WEBGL_debug_renderer_info'); var v=d ? g.getParameter(d.UNMASKED_VENDOR_WEBGL) : null; c.width=0;c.height=0; return v||null; }catch(e){ return null; } }"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "1234567890",
+        "containerId": "12345678",
+        "variableId": "93",
+        "name": "JS Env WebGL Renderer",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function(){ try{ var c=document.createElement('canvas'); var g=c.getContext('webgl')||c.getContext('experimental-webgl'); if(!g) return null; var d=g.getExtension('WEBGL_debug_renderer_info'); var r=d ? g.getParameter(d.UNMASKED_RENDERER_WEBGL) : null; c.width=0;c.height=0; return r||null; }catch(e){ return null; } }"
+          }
+        ],
+        "formatValue": {}
+      }
+    ],
+    "tagManagerUrl": "https://tagmanager.google.com/#/versions/accounts/1234567890/containers/12345678/versions/0?apiLink=version"
+  }
+}

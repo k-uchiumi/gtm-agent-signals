@@ -34,17 +34,17 @@ AIエージェントを調べるために、ブラウザの環境値とマウス
 
 ### 2. 測定IDを入れる
 
-変数 `【変数名：JSONと照合】` の値 `G-XXXXXXXXXX` を、自分のGA4の測定IDに変える。
+変数 `GA4測定ID` の値 `G-XXXXXXXXXX` を、自分のGA4の測定IDに変える。
 
 ### 3. Googleタグを1つにする
 
-すでに同じ測定IDのGoogleタグがある場合は、インポートしたGoogleタグを削除し、元のGoogleタグの「共有イベントの設定」に、下の「環境値」のパラメータを追加する。
+すでに同じ測定IDのGoogleタグがある場合は、インポートしたGoogleタグを削除し、元のGoogleタグの「共有イベント設定」に、下の「環境値」のパラメータを追加する。
 同じ測定IDのGoogleタグを2つ動かさないでください。
 
 ### 4. 確認して公開する
 
 1. プレビューでページを開き、`page_view` に `env_` で始まるパラメータが付いていることを確認する
-2. マウスを動かしてからページを離れ、`mouse_signals` が送られていることを確認する 【送信の条件：JSONと照合】
+2. マウスを動かしてから別のタブに切り替えるかページを離れ、`mouse_signals` が送られていることを確認する（マウスのない端末では、ページを開いた時点で `mm_sample_count` が0で送られる）
 3. 公開する
 
 ### 5. データを見る
@@ -75,9 +75,11 @@ Ask Advisorはベータ版なので、アカウントや言語設定によって
 
 `mm_sample_count` `mm_mean_speed` `mm_max_speed` `mm_speed_cv` `mm_straightness` `mm_direction_changes` `mm_accel_sign_flips` `mm_had_move_before_click`
 
+直近50点までの動きから計算した値です。`mm_straightness` は「動いた距離÷始点と終点の距離」なので、1に近いほど直線です。
+
 ### 上限
 
-- `mouse_signals` は環境値17個とマウス8個で、GA4の上限の25個ちょうどです。ほかのパラメータを足すと、一部が記録されません
+- `mouse_signals` は環境値17個とマウス8個で、GA4の上限の25個ちょうどです。ほかのパラメータを足すと、一部が記録されません。減らすなら、同じ値が入る `ua_platform` と `env_platform` のどちらかを外してください
 - 値は100文字までです。`ua_raw` と `env_webgl_renderer` は途中で切れることがあります
 
 ## ライセンス
